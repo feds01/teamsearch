@@ -27,3 +27,12 @@ updates:
         patterns: ["*"]
     commit-message:
       prefix: "ci(deps)"
+
+  # Proposes the next stable for rust-toolchain.toml, so CodSpeed compares
+  # benchmarks built by the same compiler and a new one gets a PR of its own.
+  - package-ecosystem: rust-toolchain
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: "chore(toolchain)"
