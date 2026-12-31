@@ -47,7 +47,7 @@ Each archive has a matching `.sha256` file you can check the download against.
 
 ## Build from source
 
-With Rust 1.88 or newer installed:
+With Rust 1.96 or newer installed:
 
 ```sh
 cargo install --git https://github.com/feds01/teamsearch teamsearch
