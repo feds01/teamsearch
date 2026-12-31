@@ -26,7 +26,7 @@ grep-matcher = "0.1.10"
 grep-regex = "0.1.15"
 ignore = "0.4.35"
 index_vec = "0.1.4"
-itertools = "0.15.0"
+itertools = "0.16.0"
 log = { version = "0.4", features = ["kv_unstable", "kv_serde"] }
 once_cell = "1.21.4"
 path-absolutize = "4.0.1"
